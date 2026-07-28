@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "Noto Sans KR", sans-serif;
+  color: #172033;
+  background: #fffdf8;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body { margin: 0; line-height: 1.6; }
+
+.site-header {
+  align-items: center;
+  background: rgba(255, 253, 248, .96);
+  border-bottom: 1px solid #e6e1d8;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem clamp(1rem, 5vw, 5rem);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.brand { color: #172033; font-weight: 800; text-decoration: none; }
+
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+
+nav a { color: #172033; font-weight: 700; text-decoration: none; }
+nav a:hover, nav a:focus-visible { color: #8b1e9b; text-decoration: underline; }
+
+main { margin: 0 auto; max-width: 72rem; padding: 0 1rem 4rem; }
+
+.hero { border-radius: 0 0 2rem 2rem; padding: clamp(4rem, 12vw, 9rem) clamp(1rem, 7vw, 6rem); background: linear-gradient(120deg, #ffe38b, #ffb5c5 45%, #b9d8ff); }
+
+h1, h2 { line-height: 1.15; margin-top: 0; }
+h1 { font-size: clamp(2.25rem, 7vw, 5rem); max-width: 11ch; }
+h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
+
+.eyebrow { font-size: .8rem; font-weight: 800; letter-spacing: .14em; }
+.content-section, .game-placeholder { padding: 4rem clamp(1rem, 7vw, 6rem); }
+.content-section + .content-section { border-top: 1px solid #e6e1d8; }
+.game-placeholder { background: #172033; border-radius: 1.5rem; color: #fff; margin-top: 2rem; }
+.game-placeholder .eyebrow { color: #ffd84d; }
+.placeholder { color: #5b4a00; font-weight: 700; }
+
+:focus-visible { outline: 3px solid #8b1e9b; outline-offset: 4px; }
+
+@media (max-width: 40rem) {
+  .site-header { align-items: flex-start; flex-direction: column; gap: .65rem; }
+  nav { gap: .75rem; }
+}
