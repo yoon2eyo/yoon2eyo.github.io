@@ -28,6 +28,7 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .hero-orbit span { background: var(--ink); color: #fff; font-size: clamp(1rem,3vw,1.8rem); font-weight: 900; margin: .3rem; padding: .1rem .8rem; transform: rotate(8deg); animation: label-bob 4s ease-in-out infinite alternate; }
 .hero-orbit span:nth-child(2) { animation-delay: -1.2s; }
 .hero-orbit span:nth-child(3) { animation-delay: -2.4s; }
+.hero-orbit .samsung-wordmark { background: #1428a0; border-radius: .2rem; color: #fff; font-size: clamp(.9rem,2.4vw,1.35rem); letter-spacing: .2em; padding: .35rem .7rem .35rem .9rem; text-transform: uppercase; }
 .section { padding: clamp(4rem,9vw,8rem) clamp(1rem,7vw,6rem); position: relative; scroll-margin-top: 5rem; }
 .section::before { background: linear-gradient(135deg,rgba(255,95,109,.12),rgba(97,192,255,.12)); border-radius: 50%; content: ""; height: clamp(8rem,18vw,16rem); pointer-events: none; position: absolute; right: clamp(-6rem,2vw,2rem); top: 12%; width: clamp(8rem,18vw,16rem); z-index: -1; animation: section-glow 15s ease-in-out infinite alternate; will-change: transform; }
 .two-column { display: grid; gap: 3rem; grid-template-columns: 1fr 1fr; }
